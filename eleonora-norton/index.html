@@ -27,7 +27,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Crimson Text"
 img{display:block;max-width:100%}
 .col{max-width:760px;margin:0 auto;padding:0 max(5vw,18px)}
 .caps{font-family:"Crimson Text",Georgia,serif;text-transform:uppercase;letter-spacing:.32em;font-size:13px;color:var(--mut)}
-.mono{width:74px;margin:56px auto 0}
+.mono{width:74px;margin:44px auto 0}
 .names{width:min(520px,86vw);margin:34px auto 0}
 .date{font-family:"Crimson Text",serif;text-transform:uppercase;letter-spacing:.22em;font-size:16px;color:var(--brown);margin:30px 0 4px}
 .venue{font-family:Lora,Georgia,serif;font-size:22px;color:var(--brown);margin:0}
@@ -89,9 +89,61 @@ section{padding:56px 0 8px}
 .foot-art img{width:100%;aspect-ratio:1179/290;object-fit:cover}
 @media(max-width:560px){body{font-size:17px}.facts{grid-template-columns:minmax(0,1fr)}.facts div+div{border-top:1px solid var(--line)}.room{grid-template-columns:minmax(0,1fr)}.rtop{grid-template-columns:minmax(0,1fr)}.price{text-align:left}.ask{margin-inline-start:0}}
 @media(prefers-reduced-motion:no-preference){.hero-art img{animation:fade 1.6s ease-out both}@keyframes fade{from{opacity:0;transform:scale(1.02)}to{opacity:1;transform:none}}}
+.tm-bar{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(4vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.tm-bar a.tm-logo{display:block;line-height:0}.tm-bar a.tm-logo img{height:22px;width:auto}
+.tm-nav{display:flex;align-items:center;gap:22px;font-family:Lora,serif;font-size:15px}
+.tm-nav a{color:var(--ink);text-decoration:none}.tm-nav a:hover{color:var(--brown)}
+.tm-burger{width:44px;height:44px;border-radius:50%;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}
+.tm-burger span{display:block;width:16px;height:1px;background:currentColor;box-shadow:0 -5px 0 currentColor,0 5px 0 currentColor}
+.tm-burger:focus-visible,.tm-nav a:focus-visible,.tm-drawer a:focus-visible,.tm-close:focus-visible{outline:2px solid var(--brown);outline-offset:3px}
+.tm-shade{position:fixed;inset:0;background:rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .25s;z-index:60}
+.tm-drawer{position:fixed;top:0;right:0;bottom:0;width:min(360px,88vw);background:#141414;color:#fff;z-index:61;transform:translateX(100%);transition:transform .3s ease;overflow:auto;padding:28px 28px 40px;text-align:center;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.tm-open .tm-shade{opacity:1;pointer-events:auto}.tm-open .tm-drawer{transform:none}
+.tm-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;background:none;color:#fff;font-size:22px;cursor:pointer}
+.tm-drawer img{height:24px;width:auto;margin:34px auto 34px}
+.tm-drawer h4{font-weight:600;font-size:15px;margin:0 0 12px}
+.tm-drawer ul{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:4px;font-size:14px}
+.tm-drawer a{color:#fff;text-decoration:none;display:inline-block;padding:4px 0}.tm-drawer a:hover{opacity:.75}
+@media(max-width:760px){.tm-nav .tm-hide{display:none}}
+@media(prefers-reduced-motion:reduce){.tm-drawer,.tm-shade{transition:none}}
 </style>
 </head>
 <body>
+<div class="tm-bar">
+  <a class="tm-logo" href="https://travelmind.com.br/" aria-label="Travelmind – site oficial"><img src="img/travelmind.png" alt="Travelmind"></a>
+  <nav class="tm-nav" aria-label="Site Travelmind">
+    <a class="tm-hide" href="https://travelmind.com.br/">Início</a>
+    <a class="tm-hide" href="https://travelmind.com.br/quem-somos/">Quem somos</a>
+    <a class="tm-hide" href="https://travelmind.com.br/roteiros-personalizados/">Roteiros personalizados</a>
+    <a class="tm-hide" href="https://travelmind.com.br/contato/">Contato</a>
+    <button class="tm-burger" id="tmMenu" aria-label="Abrir menu" aria-expanded="false" aria-controls="tmDrawer"><span></span></button>
+  </nav>
+</div>
+<div class="tm-shade" id="tmShade"></div>
+<aside class="tm-drawer" id="tmDrawer" aria-label="Menu Travelmind" aria-hidden="true">
+  <button class="tm-close" id="tmClose" aria-label="Fechar menu">✕</button>
+  <img src="img/travelmind-branco.png" alt="Travelmind">
+  <h4>Institucional</h4>
+  <ul>
+    <li><a href="https://travelmind.com.br/">Início</a></li>
+    <li><a href="https://travelmind.com.br/quem-somos/">Quem Somos</a></li>
+    <li><a href="https://travelmind.com.br/roteiros-personalizados/">Roteiros Personalizados</a></li>
+    <li><a href="https://travelmind.com.br/passagens-aereas/">Passagens Aéreas</a></li>
+    <li><a href="https://travelmind.com.br/viagens-corporativas/">Viagens Corporativas</a></li>
+    <li><a href="https://travelmind.com.br/duvidas-frequentes/">Dúvidas frequentes</a></li>
+    <li><a href="https://travelmind.com.br/contato/">Contato</a></li>
+  </ul>
+  <h4>Contato</h4>
+  <ul>
+    <li>contato@travelmind.com.br</li>
+    <li><a href="https://wa.me/554738420108" target="_blank" rel="noopener">(47) 3842-0108</a></li>
+  </ul>
+  <h4>Fique por dentro</h4>
+  <ul>
+    <li><a href="https://www.instagram.com/travelmindbr/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="https://www.facebook.com/travelmindbr/" target="_blank" rel="noopener">Facebook</a></li>
+  </ul>
+</aside>
 <header>
   <img class="mono" src="img/monograma.png" alt="Monograma E N">
   <img class="names" src="img/nomes.png" alt="Eleonora e Norton">
@@ -175,6 +227,12 @@ document.getElementById("totFree").textContent=totFree;
 document.getElementById("wa").href=wa("Olá, Travelmind! Sou convidado(a) do casamento de Eleonora & Norton e gostaria de informações sobre a hospedagem.");
 document.getElementById("tel").textContent=D.contato.telefone;
 const [y,m,d]=D.atualizadoEm.split("-");document.getElementById("stamp").textContent="Disponibilidade atualizada em "+d+"/"+m+"/"+y+".";
+}
+{
+const b=document.getElementById("tmMenu"),d=document.getElementById("tmDrawer"),sh=document.getElementById("tmShade"),c=document.getElementById("tmClose");
+const set=o=>{document.body.classList.toggle("tm-open",o);b.setAttribute("aria-expanded",o);d.setAttribute("aria-hidden",!o);if(o)c.focus();else b.focus()};
+b.onclick=()=>set(true);c.onclick=()=>set(false);sh.onclick=()=>set(false);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("tm-open"))set(false)});
 }
 </script>
 </body>
