@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hospedagem · Eleonora & Norton</title>
+<meta name="description" content="Hospedagem oficial para os convidados do casamento de Eleonora e Norton em Il Borgo di Vignamaggio, Toscana, 7 a 10 de setembro de 2027.">
+<meta property="og:title" content="Hospedagem · Eleonora & Norton">
+<meta property="og:description" content="Hotéis oficiais do casamento em Il Borgo di Vignamaggio, Toscana · 7 a 10 de setembro de 2027.">
+<meta property="og:image" content="https://eventos.travelmind.com.br/eleonora-norton/img/aquarela.jpg">
+<meta property="og:url" content="https://eventos.travelmind.com.br/eleonora-norton/">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/monograma.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a mesma papelaria do convite de Eleonora & Norton: delicada, centrada, com muito ar.
+   IDEA: mais uma página do convite, o encarte de hospedagem.
+   PICTURE: a aquarela de Vignamaggio no topo e a faixa de colinas no rodapé, do próprio convite.
+   COLOUR and TYPE: creme #FBF6EC, oliva #6E7350, terracota #8A5A3B, caligrafia #9E603C; Lora e Crimson Text, como no convite. Paleta fixa nos dois temas.
+   LAYOUT: coluna central estreita; monograma, nomes, datas, aquarela; hotéis separados por divisores com losango; mapa, condições e contato. */
+:root{color-scheme:light;--bg:#fbf6ec;--paper:#fffdf8;--ink:#4a4135;--olive:#6e7350;--brown:#8a5a3b;--mut:#9a8470;--line:#e6dccb;--soft:#f5eedf;--sold:#a2483a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Crimson Text",Georgia,serif;overflow-x:clip;text-align:center}
+img{display:block;max-width:100%}
+.col{max-width:760px;margin:0 auto;padding:0 max(5vw,18px)}
+.caps{font-family:"Crimson Text",Georgia,serif;text-transform:uppercase;letter-spacing:.32em;font-size:13px;color:var(--mut)}
+.mono{width:74px;margin:56px auto 0}
+.names{width:min(520px,86vw);margin:34px auto 0}
+.date{font-family:"Crimson Text",serif;text-transform:uppercase;letter-spacing:.22em;font-size:16px;color:var(--brown);margin:30px 0 4px}
+.venue{font-family:Lora,Georgia,serif;font-size:22px;color:var(--brown);margin:0}
+.hero-art{width:100%;max-width:1180px;margin:28px auto 0;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 22%,#000 82%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 22%,#000 82%,transparent)}
+.hero-art img{width:100%;aspect-ratio:1179/860;object-fit:cover}
+h1,h2{font-family:Lora,Georgia,serif;font-weight:400;color:var(--olive);line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,52px)}
+h2{font-size:clamp(30px,4.4vw,38px)}
+.div{display:flex;align-items:center;justify-content:center;gap:10px;margin:22px auto}
+.div::before,.div::after{content:"";width:62px;height:1px;background:var(--line)}
+.div i{width:7px;height:7px;background:var(--brown);transform:rotate(45deg)}
+.lead{font-style:italic;color:var(--ink);margin:0 auto;max-width:34em}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:30px 0 10px;border-block:1px solid var(--line)}
+.facts div{padding:16px 8px}
+.facts b{display:block;font-family:Lora,serif;font-weight:400;font-size:21px;color:var(--brown);white-space:nowrap}
+.facts em{display:block;font-size:15px;color:var(--mut)}
+.note{font-style:italic;font-size:16px;color:var(--mut);margin:14px auto 0;max-width:34em}
+section{padding:56px 0 8px}
+.hotel{padding:8px 0 4px}
+.hotel h3{font-family:Lora,Georgia,serif;font-weight:400;font-size:clamp(28px,4vw,34px);color:var(--brown);margin:0;line-height:1.15}
+.hotel .where{margin-top:8px}
+.hotel .desc{font-style:italic;margin:14px auto 0;max-width:32em}
+.flag{font-size:16px;color:var(--brown);margin:12px auto 0;max-width:32em}
+.photo{margin:20px auto 0;border-radius:4px;overflow:hidden;aspect-ratio:3/2;background:var(--soft)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo{max-width:760px}
+.rooms{margin:22px auto 0;max-width:680px;text-align:left}
+.room{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;padding:16px 0;border-top:1px solid var(--line);align-items:start}
+.room.nophoto{grid-template-columns:minmax(0,1fr)}
+.room:last-child{border-bottom:1px solid var(--line)}
+.rimg{border-radius:3px;overflow:hidden;aspect-ratio:3/2;background:var(--soft)}
+.rimg img{width:100%;height:100%;object-fit:cover}
+.rtop{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 18px}
+.hinfo{list-style:none;padding:0;margin:14px auto 0;max-width:680px;text-align:left;font-size:15px;color:var(--mut)}
+.hinfo li{padding:3px 0 3px 18px;position:relative}
+.hinfo li::before{content:"";position:absolute;left:2px;top:12px;width:5px;height:5px;background:var(--brown);transform:rotate(45deg)}
+.rname{font-family:Lora,serif;font-size:19px;color:var(--olive)}
+.sm{font-size:15px;color:var(--mut)}
+.price{text-align:right;white-space:nowrap}
+.price b{display:block;font-family:Lora,serif;font-weight:400;font-size:22px;color:var(--brown);line-height:1.2}
+.avail{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:6px}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dots i{width:8px;height:8px;transform:rotate(45deg);background:var(--olive)}
+.dots i.off{background:var(--line)}
+.state{font-size:15px;color:var(--olive);white-space:nowrap}
+.state.low{color:var(--brown)}.state.out{color:var(--sold)}
+.ask{margin-inline-start:auto;color:var(--brown);font-size:16px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;min-height:44px;display:inline-flex;align-items:center}
+.ask:focus-visible{outline:2px solid var(--brown);outline-offset:3px}
+.room.sold .rname,.room.sold .price{opacity:.55}
+.map{width:min(340px,80vw);margin:24px auto 0}
+.terms{text-align:left;max-width:560px;margin:22px auto 0;padding:0;list-style:none}
+.terms li{padding:10px 0 10px 22px;border-top:1px solid var(--line);position:relative}
+.terms li::before{content:"";position:absolute;left:2px;top:20px;width:6px;height:6px;background:var(--brown);transform:rotate(45deg)}
+.agency{font-family:Lora,serif;font-size:24px;color:var(--brown);margin:0}
+.contact a{color:var(--ink);text-underline-offset:3px}
+.bye{font-style:italic;color:var(--brown);margin:0}
+.stamp{font-size:14px;color:var(--mut)}
+.foot-art{margin-top:30px;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 45%);mask-image:linear-gradient(to bottom,transparent,#000 45%)}
+.foot-art img{width:100%;aspect-ratio:1179/290;object-fit:cover}
+@media(max-width:560px){body{font-size:17px}.facts{grid-template-columns:minmax(0,1fr)}.facts div+div{border-top:1px solid var(--line)}.room{grid-template-columns:minmax(0,1fr)}.rtop{grid-template-columns:minmax(0,1fr)}.price{text-align:left}.ask{margin-inline-start:0}}
+@media(prefers-reduced-motion:no-preference){.hero-art img{animation:fade 1.6s ease-out both}@keyframes fade{from{opacity:0;transform:scale(1.02)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<header>
+  <img class="mono" src="img/monograma.png" alt="Monograma E N">
+  <img class="names" src="img/nomes.png" alt="Eleonora e Norton">
+  <p class="date">07 a 10 de setembro de 2027</p>
+  <p class="venue">Il Borgo di Vignamaggio</p>
+  <p class="caps" style="margin:6px 0 0">Toscana · Itália</p>
+  <div class="hero-art"><img src="img/aquarela.jpg" alt="Aquarela de Il Borgo di Vignamaggio entre vinhedos e ciprestes"></div>
+</header>
+
+<div class="col">
+  <h1>Hospedagem</h1>
+  <p class="caps" style="margin-top:10px">Hotéis oficiais do casamento</p>
+  <div class="div"><i></i></div>
+  <p class="lead">Selecionamos hotéis próximos a Vignamaggio, no coração do Chianti, com quartos reservados para os convidados.</p>
+  <div class="facts">
+    <div><span class="caps">Check-in</span><b>07.09</b><em>Terça-feira</em></div>
+    <div><span class="caps">Check-out</span><b>10.09</b><em>Sexta-feira</em></div>
+    <div><span class="caps">Disponíveis</span><b id="totFree">—</b><em>quartos neste momento</em></div>
+  </div>
+  <p class="note">Valores finais em reais, por quarto, para as três noites, com pagamento em até 6 parcelas diretamente com a Travelmind. Valores e disponibilidade ainda provisórios.</p>
+  <p class="stamp" id="stamp"></p>
+
+  <main id="hoteis"></main>
+
+  <section>
+    <h2>Onde ficam</h2>
+    <p class="lead" style="margin-top:10px">Il Borgo fica no Chianti, entre Florença e Siena. Os hotéis estão em Greve, Panzano, Radda e Tavarnelle, todos com acesso pelas estradas do Chianti.</p>
+    <img class="map" src="img/mapa.png" alt="Mapa da região entre Florença e Siena com Vignamaggio, Greve in Chianti e Panzano in Chianti">
+  </section>
+
+  <section>
+    <h2>Condições</h2>
+    <div class="div"><i></i></div>
+    <ul class="terms">
+      <li>Valores finais em reais, por quarto, para a estadia de 7 a 10 de setembro de 2027. Outras datas, sob consulta.</li>
+      <li>Pagamento diretamente com a Travelmind, em até 6 parcelas.</li>
+      <li>Cancelamento conforme a política de cada hotel, acrescido de 10% referentes a taxas administrativas e financeiras.</li>
+      <li>Taxa de turismo local à parte, paga diretamente no hotel.</li>
+      <li>Valores com ≈ são de referência em reais, sujeitos à tarifa final e ao câmbio.</li>
+      <li>Os quartos são garantidos por ordem de confirmação e pagamento; até lá, a disponibilidade pode mudar.</li>
+      <li>Valores ainda provisórios, sujeitos à confirmação dos hotéis.</li>
+      <li>Informe os nomes completos de todos os hóspedes como constam nos passaportes.</li>
+    </ul>
+  </section>
+
+  <section class="contact">
+    <p class="agency">Travelmind - Agência de Turismo</p>
+    <p class="lead" style="margin-top:6px">Traslados privativos, reservas de hotéis e passeios na região.</p>
+    <p style="margin:12px 0 0">eleonoraenorton@travelmind.com.br<br><a id="wa" href="#" target="_blank" rel="noopener">WhatsApp <span id="tel"></span></a></p>
+    <div class="div"><i></i></div>
+    <p class="bye">Ficaremos muito felizes com a sua presença.</p>
+  </section>
+</div>
+<div class="foot-art"><img src="img/faixa.jpg" alt=""></div>
+
+<script type="application/json" id="dados">
+{"atualizadoEm":"2026-12-03","contato":{"whatsapp":"554738420108","telefone":"+55 47 3842-0108"},"hoteis":[{"id":"pieve-aldina","nome":"Pieve Aldina","selo":"Relais & Châteaux · 5 estrelas","cidade":"Radda in Chianti","foto":"img/hoteis/pieve-aldina_hotel.jpg","desc":"Antiga pieve restaurada entre vinhedos e bosques do Chianti Classico, com a hospitalidade intimista de um membro Relais & Châteaux.","inclui":"Café da manhã incluso","cancel":"Cancelamento sem custo do hotel até 01/08/2027, sempre com 10% de taxas administrativas e financeiras.","taxa":"Taxa de turismo local: € 4 por pessoa por noite, paga no hotel.","obs":"","quartos":[{"id":"luxo","tipo":"Quarto Casal Luxo","det":"39 m² · 1 cama king · 2 adultos","total":4,"conf":0,"valor":15361,"parcela":2560.17,"foto":"img/hoteis/pieve-aldina_luxo.jpg"},{"id":"junior","tipo":"Quarto Casal Júnior","det":"53 m² · 1 cama king · 2 adultos","total":6,"conf":0,"valor":19422,"parcela":3237.0,"foto":"img/hoteis/pieve-aldina_junior.jpg"},{"id":"familia","tipo":"Quarto Família","det":"55 m² · 1 cama king + 1 queen","total":4,"conf":0,"valor":22364,"parcela":3727.33,"foto":"img/hoteis/pieve-aldina_familia.jpg"}]},{"id":"campomaggio","nome":"Villa Campomaggio","selo":"Resort & Spa","cidade":"Radda in Chianti","foto":"img/hoteis/campomaggio_hotel.jpg","desc":"Villa histórica cercada de jardins, com spa e piscina voltados para as colinas do Chianti.","inclui":"Café da manhã e spa inclusos","cancel":"Condições de cancelamento do grupo em negociação com o hotel.","taxa":"","obs":"Valores de referência, sujeitos à tarifa final de grupo e ao câmbio.","quartos":[{"id":"duplo","tipo":"Superior Duplo com vista","det":"2 adultos","total":20,"conf":0,"valor":7436,"parcela":1239.33,"aprox":true,"foto":"img/hoteis/campomaggio_duplo.jpg"},{"id":"triplo","tipo":"Superior Triplo","det":"até 3 pessoas","total":4,"conf":0,"valor":8480,"parcela":1413.33,"aprox":true,"foto":"img/hoteis/campomaggio_triplo.jpg"}]},{"id":"le-barone","nome":"Villa Le Barone","selo":"4 estrelas","cidade":"Panzano in Chianti","foto":"img/hoteis/le-barone_hotel.jpg","desc":"Antiga residência de família transformada em hotel, com jardins e piscina entre vinhedos, perto da vila de Panzano.","inclui":"Café da manhã incluso","cancel":"Tarifa reembolsável: cancelamento sem custo do hotel até 17/08/2027, sempre com 10% de taxas administrativas e financeiras.","taxa":"","obs":"","quartos":[{"id":"classico","tipo":"Quarto Clássico","det":"2 adultos","total":4,"conf":0,"valor":6390,"parcela":1065.0,"foto":"img/hoteis/le-barone_classico.jpg"},{"id":"superior","tipo":"Quarto Superior","det":"2 adultos · mais amplo que o Clássico","total":6,"conf":0,"valor":7356,"parcela":1226.0,"foto":"img/hoteis/le-barone_superior.jpg"}]},{"id":"borgo-cabreo","nome":"Borgo del Cabreo","selo":"Relais de charme","cidade":"Greve in Chianti","foto":"img/hoteis/borgo-cabreo_hotel.jpg","desc":"Pequeno burgo no alto de uma colina, entre vinhedos e oliveiras das Tenute Folonari, com piscina panorâmica aquecida, a 700 m de Greve in Chianti.","inclui":"Café da manhã incluso","cancel":"Tarifa reembolsável: cancelamento sem custo do hotel até 02/09/2027, sempre com 10% de taxas administrativas e financeiras.","taxa":"","obs":"","quartos":[{"id":"classico","tipo":"Quarto Clássico","det":"2 adultos","total":1,"conf":0,"valor":7038,"parcela":1173.0,"foto":"img/hoteis/borgo-cabreo_classico.jpg"},{"id":"superior","tipo":"Quarto Superior","det":"2 adultos","total":2,"conf":0,"valor":7686,"parcela":1281.0,"foto":"img/hoteis/borgo-cabreo_superior.jpg"},{"id":"luxo","tipo":"Quarto Luxo","det":"2 adultos","total":4,"conf":0,"valor":8173,"parcela":1362.17,"foto":"img/hoteis/borgo-cabreo_luxo.jpg"},{"id":"suite","tipo":"Suíte","det":"2 adultos","total":1,"conf":0,"valor":10605,"parcela":1767.5,"foto":"img/hoteis/borgo-cabreo_suite.jpg"}]},{"id":"pietra-cabreo","nome":"La Pietra del Cabreo","selo":"Relais de charme","cidade":"Greve in Chianti","foto":"img/hoteis/pietra-cabreo_hotel.jpg","desc":"Antigo núcleo rural restaurado pela família Folonari e aberto em 2021, com interiores de elegância moderna e vistas amplas dos vinhedos.","inclui":"Café da manhã incluso","cancel":"Tarifa reembolsável: cancelamento sem custo do hotel até 02/09/2027, sempre com 10% de taxas administrativas e financeiras.","taxa":"","obs":"","quartos":[{"id":"classico","tipo":"Quarto Clássico","det":"2 adultos","total":1,"conf":0,"valor":6883,"parcela":1147.17,"foto":"img/hoteis/pietra-cabreo_classico.jpg"},{"id":"superior","tipo":"Quarto Superior","det":"2 adultos","total":2,"conf":0,"valor":7834,"parcela":1305.67,"foto":"img/hoteis/pietra-cabreo_superior.jpg"},{"id":"luxo","tipo":"Quarto Luxo","det":"2 adultos","total":4,"conf":0,"valor":8469,"parcela":1411.5,"foto":"img/hoteis/pietra-cabreo_luxo.jpg"},{"id":"junior","tipo":"Júnior Suíte","det":"2 adultos","total":1,"conf":0,"valor":9420,"parcela":1570.0,"foto":"img/hoteis/pietra-cabreo_junior.jpg"}]},{"id":"como-castello","nome":"COMO Castello del Nero","selo":"5 estrelas","cidade":"Tavarnelle Val di Pesa","foto":"img/hoteis/como-castello_hotel.jpg","desc":"Castelo histórico transformado em hotel cinco estrelas, com spa COMO Shambhala e amplos jardins no Chianti.","inclui":"","cancel":"Depósitos não reembolsáveis, conforme a política do hotel.","taxa":"","obs":"Disponibilidade e valores sob consulta: a tarifa varia conforme a disponibilidade do hotel no momento da reserva.","quartos":[{"id":"estate","tipo":"Quarto Estate","total":null,"conf":0,"valor":22435,"aprox":true,"apartir":true,"foto":""},{"id":"tavarnelle","tipo":"Quarto Tavarnelle","total":null,"conf":0,"valor":24547,"aprox":true,"apartir":true,"foto":""},{"id":"suite","tipo":"Suíte Tavarnelle / Loft","total":null,"conf":0,"valor":28644,"aprox":true,"apartir":true,"foto":""},{"id":"heritage","tipo":"Heritage","total":null,"conf":0,"valor":41664,"aprox":true,"apartir":true,"foto":""}]}]}
+</script>
+<script>
+{
+const D=JSON.parse(document.getElementById("dados").textContent);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const brl=v=>"R$ "+Number(v).toLocaleString("pt-BR",{maximumFractionDigits:0});
+const wa=t=>"https://wa.me/"+encodeURIComponent(D.contato.whatsapp)+"?text="+encodeURIComponent(t);
+let totFree=0;
+const cents=v=>"R$ "+Number(v).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+document.getElementById("hoteis").innerHTML=D.hoteis.map(h=>{
+  const rooms=h.quartos.map(q=>{const consult=q.total==null;const free=consult?null:Math.max(0,q.total-(q.conf||0));if(free)totFree+=free;
+    const sold=!consult&&free===0,low=!consult&&free>0&&free<=2;
+    const state=consult?`<span class="state">Disponibilidade sob consulta</span>`:sold?`<span class="state out">Esgotado</span>`:`<span class="state ${low?"low":""}">${free===1?"1 quarto disponível":free+" de "+q.total+" disponíveis"}${low?" · últimos":""}</span>`;
+    const dots=consult?"":`<span class="dots" aria-hidden="true">${Array.from({length:q.total},(_,k)=>`<i class="${k<free?"":"off"}"></i>`).join("")}</span>`;
+    const pre=q.apartir?"a partir de ":"",ap=q.aprox?"≈ ":"";
+    const price=q.valor!=null?`<div class="price"><span class="sm">${q.apartir?"A partir de · 3 noites":"Total 3 noites"}</span><b>${ap}${esc(brl(q.valor))}</b>${q.parcela?`<span class="sm">ou 6x de ${esc(cents(q.parcela))}</span>`:`<span class="sm">em até 6x</span>`}</div>`:`<div class="price"><span class="sm">Valor</span><b>Sob consulta</b></div>`;
+    const msg=`Olá, Travelmind! Gostaria de reservar no ${h.nome} – ${q.tipo}, para o casamento de Eleonora & Norton (7 a 10/09/2027). Meu nome é: `;
+    const img=q.foto?`<div class="rimg"><img src="${esc(q.foto)}" alt="${esc(h.nome+" – "+q.tipo)}" loading="lazy"></div>`:"";
+    return `<div class="room ${sold?"sold":""} ${q.foto?"":"nophoto"}">${img}<div class="rinfo"><div class="rtop"><div><div class="rname">${esc(q.tipo)}</div>${q.det?`<div class="sm">${esc(q.det)}</div>`:""}</div>${price}</div><div class="avail">${dots}${state}${sold?"":`<a class="ask" href="${esc(wa(msg))}" target="_blank" rel="noopener">${consult?"Consultar disponibilidade":"Solicitar este quarto"}</a>`}</div></div></div>`}).join("");
+  const foto=h.foto?`<div class="photo"><img src="${esc(h.foto)}" alt="${esc(h.nome)}" loading="lazy"></div>`:"";
+  const info=[h.inclui,h.cancel,h.taxa].filter(Boolean).map(t=>`<li>${esc(t)}</li>`).join("");
+  return `<section class="hotel" id="${esc(h.id)}"><div class="div"><i></i></div><h3>${esc(h.nome)}</h3><p class="caps where">${esc(h.selo)} · ${esc(h.cidade)}</p>${foto}<p class="desc">${esc(h.desc)}</p>${h.obs?`<p class="flag">${esc(h.obs)}</p>`:""}<div class="rooms">${rooms}</div>${info?`<ul class="hinfo">${info}</ul>`:""}</section>`}).join("");
+document.getElementById("totFree").textContent=totFree;
+document.getElementById("wa").href=wa("Olá, Travelmind! Sou convidado(a) do casamento de Eleonora & Norton e gostaria de informações sobre a hospedagem.");
+document.getElementById("tel").textContent=D.contato.telefone;
+const [y,m,d]=D.atualizadoEm.split("-");document.getElementById("stamp").textContent="Disponibilidade atualizada em "+d+"/"+m+"/"+y+".";
+}
+</script>
+</body>
+</html>
