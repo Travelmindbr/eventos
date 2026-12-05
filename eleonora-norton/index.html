@@ -110,7 +110,7 @@ section{padding:56px 0 8px}
 .tb td{padding:12px 6px;line-height:1.35;border-bottom:1px solid var(--line);vertical-align:middle}
 .tb a{font-family:Lora,serif;color:var(--brown);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;font-size:16px}
 .tb .r{text-align:right}.tb .mn{display:block;font-size:13px}.tb .c{color:var(--mut)}.tb .n{color:var(--olive);font-family:Lora,serif;font-size:18px;font-variant-numeric:lining-nums}.tb .n .lbl{display:none}.tb .v{font-family:Lora,Georgia,serif;font-size:15px;color:var(--ink);font-variant-numeric:lining-nums}.tb .v span{white-space:nowrap}.tb .d{font-family:Lora,Georgia,serif;font-size:15px;color:var(--ink);font-variant-numeric:lining-nums}.tb .d .mn{font-family:"Crimson Text",Georgia,serif;color:var(--mut);font-size:14px}.tb .q{color:var(--mut);font-style:italic}.tb .z{color:var(--sold)}
-.tb-note{font-style:italic;font-size:14px;color:var(--mut);margin:12px 0 0}
+.tb-note{font-style:italic;font-size:14px;color:var(--mut);margin:12px 0 0}.tb-lead{text-align:center;font-family:Lora,Georgia,serif;font-size:clamp(16px,2.2vw,18px);color:var(--brown,#8a5a3b);margin:-4px 0 14px;letter-spacing:.01em;text-wrap:balance}
 @media(max-width:600px){.tb thead{display:none}.tb,.tb tbody,.tb tr,.tb td{display:block;width:100%}.tb tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 2px;border-bottom:1px solid var(--line);text-align:left}.tb td{border:0;padding:0}.tb td:nth-child(1){grid-column:1/-1}.tb td:nth-child(2){grid-column:1/-1;font-size:14px}.tb td.r{text-align:left}.tb td:nth-child(4){text-align:right;align-self:center}.tb .n .lbl{display:inline;font-family:"Crimson Text",Georgia,serif;font-size:15px;color:var(--olive)}.tb td:nth-child(5){grid-column:1/-1;text-align:left}.tb .mn{display:inline}.tb .mn::before{content:" · "}.tb .d{font-size:15px;color:var(--mut)}}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -194,10 +194,10 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
   <section class="resumo" aria-labelledby="resumoT" style="padding:0">
     <div class="div"><i></i></div>
     <h2 id="resumoT">Resumo dos hotéis</h2>
+    <p class="tb-lead">Valores por quarto, total das 3&nbsp;noites, em&nbsp;até&nbsp;6x</p>
     <table class="tb"><colgroup><col style="width:28%"><col style="width:20%"><col style="width:23%"><col style="width:13%"><col style="width:16%"></colgroup>
       <thead><tr><th>Hotel</th><th>Categoria</th><th class="r">Valor 3 noites</th><th class="r">Disponíveis</th><th class="r" title="Distância de carro até Il Borgo di Vignamaggio">Até o evento</th></tr></thead>
       <tbody id="resumoBody"></tbody></table>
-    <p class="tb-note">Valores por quarto, total das 3 noites, em até 6x. Toque no nome do hotel para ver os quartos.</p>
   </section>
 
   <main id="hoteis"></main>
