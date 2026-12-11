@@ -131,7 +131,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .tm-drawer a{color:#fff;text-decoration:none;display:inline-block;padding:4px 0}.tm-drawer a:hover{opacity:.75}
 @media(max-width:760px){.tm-nav .tm-hide{display:none}}
 @media(prefers-reduced-motion:reduce){.tm-drawer,.tm-shade{transition:none}}
-.tb .d .tm{font-family:Lora,Georgia,serif;font-weight:500;font-size:17px;color:var(--ink)}.tb .d{color:var(--mut);font-size:14px}.tb .d .km{display:block;font-size:12.5px;color:var(--mut)}@media(max-width:640px){.tb .d .km{display:inline}.tb .d .km::before{content:" · "}}</style>
+.tb .d .tm{font-family:Lora,Georgia,serif;font-weight:400;font-size:15px;color:var(--mut);font-variant-numeric:lining-nums}.tb .d{color:var(--mut);font-size:14px}.tb .d .km{display:block;font-size:12.5px;color:var(--mut)}@media(max-width:640px){.tb .d .km{display:inline}.tb .d .km::before{content:" · "}}</style>
 </head>
 <body>
 <div class="tm-bar">
@@ -267,7 +267,7 @@ document.getElementById("hoteis").innerHTML=vis.map(h=>{
     const cat=String(h.selo).replace(/(\d)★/,"$1 estrelas").replace(/(\d) estrelas/,"$1\u00a0estrelas");
     const val=vs.length?(`<span>R$ ${esc(fmt(mn))}</span>`+(mx>mn?` <span>a ${esc(fmt(mx))}</span>`:"")):"Valor em breve";
     const disp=cons?'<td class="r q">sob consulta</td>':(free?`<td class="r n">${free}<span class="lbl"> ${free===1?"quarto disponível":"quartos disponíveis"}</span></td>`:'<td class="r z">esgotado</td>');
-    return `<tr><td><a href="#${esc(h.id)}">${esc(h.nome)}</a></td><td class="c">${esc(cat)}</td><td class="r v">${val}</td><td class="r d">${h.dist?"<b class=\"tm\">"+esc(h.dist.min)+" min</b> de carro <span class=\"km\">"+esc(h.dist.km)+" km</span>":""}</td></tr>`}).join("");};
+    return `<tr><td><a href="#${esc(h.id)}">${esc(h.nome)}</a></td><td class="c">${esc(cat)}</td><td class="r v">${val}</td><td class="r d">${h.dist?"<span class=\"tm\">"+esc(h.dist.min)+" min</span> de carro <span class=\"km\">"+esc(h.dist.km)+" km</span>":""}</td></tr>`}).join("");};
 draw();
 fetch("disponibilidade.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.conf)return;for(const h of D.hoteis)for(const q of h.quartos){const k=h.id+"|"+q.id;if(typeof j.conf[k]==="number")q.conf=Math.max(j.conf[k],q.confMin||0)}if(j.atualizadoEm){const p=String(j.atualizadoEm).split("-");if(p.length===3)document.getElementById("stamp").textContent="Disponibilidade revisada diariamente · última alteração em "+p[2]+"/"+p[1]+"/"+p[0]+"."}draw()}).catch(()=>{});
 document.getElementById("wa").href=wa("Olá, Travelmind! Sou convidado(a) do casamento de Eleonora & Norton e gostaria de informações sobre a hospedagem.");
